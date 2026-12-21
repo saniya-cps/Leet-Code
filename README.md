@@ -3,7 +3,7 @@
 
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-2B2B2B?style=flat-square)
 ![Sync](https://img.shields.io/badge/Automated%20via-LeetHub%20v2-333333?style=flat-square)
-![Language](https://img.shields.io/badge/Language-Python-2B5B84?style=flat-square)
+![Language](https://img.shields.io/badge/Language-Java-2B5B84?style=flat-square)
 
 ## Overview
 
